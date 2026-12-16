@@ -156,7 +156,7 @@
     "typescript-eslint": "^8.59.4",
     "url-loader": "4.1.1",
     "verdaccio": "6.11.1",
-    "vite": "7.3.7",
+    "vite": "7.3.8",
     "webpack": "5.112.2",
     "webpack-merge": "5.8.0",
     "zocker": "3.0.0"
